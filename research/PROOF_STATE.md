@@ -176,3 +176,10 @@ mckay.md`.
   pursued to a verdict because their exact quantitative form wasn't
   confirmed within scope. See
   `research_log/0009-spectral-survey-joint-constraints.md`.
+- 2026-11-28: closed cycle 9's one open thread (small-|λ_min| clique-
+  forcing theorem, arXiv:2509.03490): fetched the real theorem, checked
+  its exact numerical hypothesis against real data (|λ_min|≈6.1-6.6
+  needed, actual ≈6.13-6.57 — needed ≤4.2, comfortably unmet). NO-GO,
+  confirmed not speculative. **Spectral avenue now fully exhausted,
+  zero open threads, across cycles 5-10.** See
+  `research_log/0010-closing-entry4-spectral-exhausted.md`.
