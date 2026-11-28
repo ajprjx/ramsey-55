@@ -68,7 +68,24 @@ enumeration) but we haven't found one; it's open work, see below.
    and one for `Wᶜ` (independent sets), each `native_decide`.
 4. `ramsey_5_5_lower_43 := ⟨W, W_cliqueFree, Wc_cliqueFree⟩`.
 
-## Build
+## Research program: toward `R(5,5) ≤ 43` (branch `research/upper-43`)
+
+This branch also hosts an open research effort to establish the matching
+upper bound, which would determine `R(5,5)` exactly. **Status: not close.**
+The published upper bound (46, Angeltveit–McKay 2024/2025) took the field
+decades to get this far; closing it to 43 entirely is a larger ask than any
+single step in that history, and it isn't even established that `R(5,5)=43`
+is true. See `research/PROOF_STATE.md` for the honest current state,
+`research/HYPOTHESES.md` for a load-bearing gap this whole research
+direction depends on (`R(4,5) ≤ 25` has no Lean proof anywhere), and
+`research/research_log/` for cycle-by-cycle notes. `LeapsInBounds/Proofs/
+Upper43/Basic.lean` has the one thing actually proved so far: the standard
+`18 ≤ d(v) ≤ 24` degree bound for a hypothetical (5,5,43)-graph — proved
+unconditionally at the structural level, conditional on the `R(4,5) ≤ 25`
+gap at the numeric level, with that dependency an explicit function
+argument rather than a hidden axiom.
+
+## Build (the R(5,5) ≥ 43 certificate above)
 
 ```bash
 elan toolchain install leanprover/lean4:v4.35.0   # or let elan resolve lean-toolchain

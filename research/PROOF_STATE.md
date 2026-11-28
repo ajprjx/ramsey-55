@@ -1,0 +1,60 @@
+# Proof state: `R(5,5) ≤ 43`
+
+**Status: not established, and not close.** This file exists to prevent
+activity from being mistaken for progress. Read `HYPOTHESES.md` before
+building on anything here.
+
+## What is actually proved (branch `research/upper-43`)
+
+1. **`LeapsInBounds/Proofs/Upper43/Basic.lean`**, unconditionally
+   (`propext, Classical.choice, Quot.sound` only, no `sorry`, no
+   `native_decide`):
+   - `cliqueFree_neighborhood`: for any graph `G` with no `K_(r+1)` and no
+     independent `s`-set, the induced subgraph on `N(v)` has no `K_r` and no
+     independent `s`-set, for every vertex `v`.
+   - `cliqueFree_nonNeighborhood`: the symmetric statement for the
+     non-neighborhood.
+   - `card_lt_of_cliqueFree`: if `R(r,s) ≤ m` and a finite graph has no `K_r`
+     and no independent `s`-set, it has fewer than `m` vertices.
+2. **Conditionally**, on an explicit, undischarged hypothesis
+   `Ramsey.UpperBound 4 5 25` passed as a function argument (not a hidden
+   axiom — see every call site):
+   - `degree_le_24`, `degree_ge`, `degree_ge_18`: the standard
+     `18 ≤ d(v) ≤ 24` degree bound for a hypothetical (5,5,43)-graph.
+
+This is exactly the standard first step every published `R(5,5)` upper-bound
+paper (McKay–Radziszowski, Angeltveit–McKay) takes. It is bookkeeping, not a
+new mathematical result — its only value here is that it's machine-checked,
+and that it makes the `R(4,5) ≤ 25` dependency explicit instead of silently
+assumed.
+
+## What is NOT established
+
+- `R(5,5) ≤ 43` itself: no progress. Nothing below the degree-bound level has
+  been attempted (pointed-graph gluing, SAT enumeration, LP certificates,
+  anything from the Angeltveit–McKay machinery).
+- `Ramsey.UpperBound 4 5 25` (i.e. `R(4,5) ≤ 25`) in Lean: does not exist
+  anywhere, by anyone, as of this writing. See `HYPOTHESES.md` — this is the
+  load-bearing open dependency for this entire research direction, not a
+  minor gap.
+- Any LP relaxation, exact rational certificate, or structural restriction
+  beyond the degree bound.
+- Any enumeration, SAT encoding, or covering-theorem argument.
+
+## Repository structure (deliberately smaller than the suggested template)
+
+The original task brief suggested a five-file split
+(`Basic/LocalBounds/PointedGraphs/Enumeration/Certificates/Main.lean`) and an
+`engine/` directory with `graph/lp/sat/enumeration` subdirectories. Only the
+first of those pieces exists. Creating four empty placeholder files and four
+empty engine subdirectories would misrepresent how much scaffolding has
+actually been built; they'll be added when (if) there's real content for
+them. Right now: one Lean file, one research log, this file, and the
+dependency/hypothesis tracking below.
+
+## History
+
+- 2026-11-28: R55-001 executed. Structural neighborhood lemma proved
+  unconditionally; degree bound proved conditional on `R(4,5) ≤ 25`;
+  identified that this dependency has no Lean formalization anywhere. See
+  `research_log/0001-r55-001.md`.
