@@ -75,29 +75,30 @@ mathematically — it's an open conjecture this research program raised
 itself. Do not conflate "no Lean proof" (H1's situation) with "no proof at
 all, possibly false" (H2's situation) when deciding what to work on next.
 
-## H3 — `Ramsey.UpperBound 3 5 14` (i.e. `R(3,5) ≤ 14`)
+## H3 — `Ramsey.UpperBound 3 5 14` (i.e. `R(3,5) ≤ 14`) — **DISCHARGED, 2026-11-28**
 
-**Used by:** `card_commonNeighborhood_le_13` in
-`LeapsInBounds/Proofs/Upper43/CommonNeighborhood.lean`, as an explicit
-function argument. See `research/conjectures/
-common-neighborhood-triangle-count.md`.
+**Status: no longer a hypothesis.** `upperBound_three_five` in
+`LeapsInBounds/Proofs/Upper43/H3Discharge.lean` proves
+`Ramsey.UpperBound 3 5 14` outright — `#print axioms` shows only
+`propext, Classical.choice, Quot.sound`, no `sorry`, no `native_decide`.
+`card_commonNeighborhood_le_13'` in the same file is the unconditional
+version of `CommonNeighborhood.lean`'s `card_commonNeighborhood_le_13`
+(kept unchanged, as the conditional form, for anyone not importing the
+discharge file — see that file's own docstring for why both exist).
+
+**How:** a minimal port of `FormalCommons/ramsey`'s
+`Ramsey/SmallRamsey/{R33,R34,R34Lower,R35,R35Lower}.lean` (closed complete
+2026-11-18) into `LeapsInBounds/External/SmallRamsey/`, not a dependency
+import — that repo pins a different Lean toolchain
+(`v4.36.0-rc2` vs this repo's `v4.35.0`) and Mathlib revision, so a direct
+`[[require]]` would need Lake to reconcile two Mathlib revisions in one
+build, not a supported configuration. The port changes no mathematics: it
+strips module-system syntax the older toolchain doesn't parse and rewrites
+internal import paths, nothing else. Full provenance in
+`LeapsInBounds/External/SmallRamsey/README.md`.
 
 **Mathematical status:** classical, settled, much older and easier than
-`R(4,5)=25` (Kalbfleisch-era, 1960s).
-
-**Formal status: unlike H1, this one DOES have a complete Lean proof,
-elsewhere, as of 2026-11-18.** FormalCommons/ramsey,
-`Ramsey/SmallRamsey/R35.lean` (upper half, issue #12/PR #54) and
-`Ramsey/SmallRamsey/R35Lower.lean` (lower half, issue #8/PR #32, an
-explicit circulant graph on `ZMod 13` with connection set the nonzero
-cubes `{1,5,8,12}`). Both closed as complete, no `sorry`, standard three
-axioms only, no `native_decide`.
-
-**Decision:** kept as an explicit hypothesis here rather than importing
-FormalCommons/ramsey as a dependency this cycle (would need pinning their
-repo/commit in `lakefile.toml` and checking their exact statement matches
-`Ramsey.UpperBound 3 5 14`'s shape here — a real but bounded integration
-task, unlike H1 which has no proof to import at all). **This is the right
-next candidate if the research program wants to discharge a hypothesis
-rather than add another conditional result** — concretely bounded, with a
-known-good source, unlike H1.
+`R(4,5)=25` (Kalbfleisch-era, 1960s) — this is why porting it (rather than
+H1, which has no Lean proof anywhere to port) was tractable in one cycle
+without consuming the cycle, exactly as anticipated when H3 was first
+flagged as the concrete next candidate.
