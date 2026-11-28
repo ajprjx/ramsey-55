@@ -50,6 +50,25 @@ bare degree bound — at that point, discharging H1 in Lean may become the
 higher-value task in its own right (see `PROOF_STATE.md`'s task-selection
 criteria).
 
+**2026-11-28 feasibility/leverage audit (full detail:
+`research_log/0012-h1-feasibility-audit.md`) — decision confirmed, with a
+correction to the trust-story claim above.** Read the Gauthier-Brown HOL4
+paper directly (`pdftotext`, not secondhand): it is a **fully kernel-
+checked proof** — MiniSat's and `nauty`'s outputs are both independently
+re-verified (SAT-proof replay; isomorphism-witness checking), not trusted
+as black boxes. The "itself trusting an external MiniSat call" phrasing
+above overstates the actual trust gap. The real obstacle to a Lean port
+is **scale**, not logic or unverified tooling: the HOL4 proof's final
+theory has 828,857 ancestor theories and took 9 machine-days across 4
+servers (512GB-1024GB RAM each) for the gluing phase alone — categorically
+different from H3's minimal, same-logic, small port. **Discharging H1
+would also add no new mathematical leverage**: every theorem in this repo
+that uses it already gets the same conclusions assuming H1 (certainly
+true); discharging it in Lean only removes an explicit hypothesis
+argument, producing no deduction not already available conditionally
+since cycle 1. **Verdict: defer, not abandon** — legitimate future
+project, not a substitute for progress on `R(5,5)≤43` itself.
+
 ## H2 — C1: every `(5,5,42)`-graph has degree in `[19,22]`
 
 **Used by:** `degree_tight_43` in

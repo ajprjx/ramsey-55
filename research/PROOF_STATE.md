@@ -209,3 +209,16 @@ mckay.md`.
   for reducing to the same missing mechanism or an existing bound. See
   `research/campaigns/triangle-k4-distributions/REPORT.md` and
   `research_log/0011-triangle-k4-harness.md`.
+- 2026-11-28 (H1 feasibility/leverage audit, per explicit task — no new
+  campaign, no code): read the Gauthier-Brown HOL4 proof of `R(4,5)≤25`
+  directly and found it fully kernel-checked (correcting this repo's
+  earlier, looser characterization), but at a scale (828,857 ancestor
+  theories, 9 machine-days on 512GB-1024GB-RAM servers) with no
+  comparable Lean infrastructure and no HOL4-to-Lean proof translator —
+  feasibility **low**, not a port. Confirmed discharging H1 would add
+  **no new mathematical leverage**: every consequence (the `[18,24]`
+  degree bound, `degree_tight_43`'s hypothesis count) is already
+  available conditionally throughout this program since cycle 1;
+  discharging it changes only the trust footnote, not what's derivable.
+  **Decision: defer.** See `HYPOTHESES.md` H1 entry and
+  `research_log/0012-h1-feasibility-audit.md`.
