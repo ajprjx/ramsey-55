@@ -74,3 +74,30 @@ mathematical fact with no Lean proof yet. H2 (C1) is not even settled
 mathematically — it's an open conjecture this research program raised
 itself. Do not conflate "no Lean proof" (H1's situation) with "no proof at
 all, possibly false" (H2's situation) when deciding what to work on next.
+
+## H3 — `Ramsey.UpperBound 3 5 14` (i.e. `R(3,5) ≤ 14`)
+
+**Used by:** `card_commonNeighborhood_le_13` in
+`LeapsInBounds/Proofs/Upper43/CommonNeighborhood.lean`, as an explicit
+function argument. See `research/conjectures/
+common-neighborhood-triangle-count.md`.
+
+**Mathematical status:** classical, settled, much older and easier than
+`R(4,5)=25` (Kalbfleisch-era, 1960s).
+
+**Formal status: unlike H1, this one DOES have a complete Lean proof,
+elsewhere, as of 2026-11-18.** FormalCommons/ramsey,
+`Ramsey/SmallRamsey/R35.lean` (upper half, issue #12/PR #54) and
+`Ramsey/SmallRamsey/R35Lower.lean` (lower half, issue #8/PR #32, an
+explicit circulant graph on `ZMod 13` with connection set the nonzero
+cubes `{1,5,8,12}`). Both closed as complete, no `sorry`, standard three
+axioms only, no `native_decide`.
+
+**Decision:** kept as an explicit hypothesis here rather than importing
+FormalCommons/ramsey as a dependency this cycle (would need pinning their
+repo/commit in `lakefile.toml` and checking their exact statement matches
+`Ramsey.UpperBound 3 5 14`'s shape here — a real but bounded integration
+task, unlike H1 which has no proof to import at all). **This is the right
+next candidate if the research program wants to discharge a hypothesis
+rather than add another conditional result** — concretely bounded, with a
+known-good source, unlike H1.

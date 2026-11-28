@@ -31,6 +31,18 @@ building on anything here.
    is neither proved nor refuted; a natural proof attempt (excess-identity
    LP relaxation) was tried and found insufficient — see the conjecture
    file for the real numbers.
+4. **Unconditionally**: `cliqueFree_commonNeighborhood` in
+   `Upper43/CommonNeighborhood.lean` — for an edge `{a,b}` of a `(5,5)`-free
+   graph, `N(a)∩N(b)` is triangle-free. **Not a new fact** — it's the same
+   `K∈R(3,5,d)` building block Angeltveit-McKay's gluing method already
+   uses; proved independently here via existing machinery, disclosed as
+   such. **Conditionally** on `Ramsey.UpperBound 3 5 14` (`H3` — unlike H1,
+   this one already has a complete Lean proof elsewhere, see
+   `HYPOTHESES.md`): `|N(a)∩N(b)| ≤ 13`, confirmed tight on real data.
+   A genuinely different (pure counting, non-gluing) attempt to leverage
+   this into a global contradiction for n=43 was tried and found, by exact
+   computation across the full degree range, to fail with a large margin —
+   see `research/conjectures/common-neighborhood-triangle-count.md`.
 
 This is exactly the standard first step every published `R(5,5)` upper-bound
 paper (McKay–Radziszowski, Angeltveit–McKay) takes. It is bookkeeping, not a
