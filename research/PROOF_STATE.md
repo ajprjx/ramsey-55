@@ -36,13 +36,22 @@ building on anything here.
    graph, `N(a)∩N(b)` is triangle-free. **Not a new fact** — it's the same
    `K∈R(3,5,d)` building block Angeltveit-McKay's gluing method already
    uses; proved independently here via existing machinery, disclosed as
-   such. **Conditionally** on `Ramsey.UpperBound 3 5 14` (`H3` — unlike H1,
-   this one already has a complete Lean proof elsewhere, see
-   `HYPOTHESES.md`): `|N(a)∩N(b)| ≤ 13`, confirmed tight on real data.
+   such. The original conditional corollary `card_commonNeighborhood_le_13`
+   (on `Ramsey.UpperBound 3 5 14`, `H3`) is kept unchanged in the same file;
+   its hypothesis is now discharged (see item 5 and `HYPOTHESES.md`).
    A genuinely different (pure counting, non-gluing) attempt to leverage
-   this into a global contradiction for n=43 was tried and found, by exact
-   computation across the full degree range, to fail with a large margin —
-   see `research/conjectures/common-neighborhood-triangle-count.md`.
+   the bound into a global contradiction for n=43 was tried and found, by
+   exact computation across the full degree range, to fail with a large
+   margin — see `research/conjectures/common-neighborhood-triangle-count.md`.
+5. **Unconditionally (H3 discharged this cycle — `H3Discharge.lean`):**
+   `card_commonNeighborhood_le_13'` (edge codegree ≤13, no hypothesis left)
+   and the new dual `card_commonNonNeighborhood_le_13` (non-edge codegree
+   ≤13, same bound). A coupled spectral attempt — the exact `tr(A^4)`
+   identity plus these codegree bounds, checked against a Cauchy-Schwarz
+   lower bound on spectral moments — was tried and ruled out by exact
+   computation, margin ~15-20x, confirmed against real data as a
+   structural (not just loose-bounding) gap. See
+   `research/research_log/0005-spectral-investigation.md`.
 
 This is exactly the standard first step every published `R(5,5)` upper-bound
 paper (McKay–Radziszowski, Angeltveit–McKay) takes. It is bookkeeping, not a
@@ -102,3 +111,14 @@ mckay.md`.
   conditional bootstrap to n=43 in Lean; found the natural proof attempt
   for C1 itself insufficient. See `research_log/0003-C1-degree-conjecture.md`
   and `research/conjectures/C1-degree-19-22.md`.
+- 2026-11-28: edge common-neighborhoods proved triangle-free (not novel,
+  disclosed as Angeltveit-McKay's own building block); a different,
+  non-gluing counting combination with it tried and ruled out exactly.
+  See `research_log/0004-common-neighborhood-triangles.md`.
+- 2026-11-28 (R55-005): discharged H3 (`R(3,5)≤14`) via a minimal port of
+  FormalCommons/ramsey, not a dependency (toolchain/Mathlib-revision
+  mismatch). Derived and proved the dual non-edge codegree bound. Tried a
+  coupled spectral argument (exact `tr(A^4)` identity + both codegree
+  bounds vs. a Cauchy-Schwarz moment inequality); ruled out exactly, with
+  a large, real-data-confirmed margin. See
+  `research_log/0005-spectral-investigation.md`.
