@@ -163,3 +163,16 @@ mckay.md`.
   program's degree/codegree restrictions now judged exhausted across
   four cycles (0005-0008); recommend a non-spectral framework next.**
   See `research_log/0008-joint-spectral-feasibility.md`.
+- 2026-11-28 (R55-008, widened to a survey per explicit instruction):
+  gated four further candidates. Lovász theta product bound
+  (`ϑ(G)ϑ(Ḃ)≥n`, unconditional — Knuth 1994, read directly): the useful
+  eigenvalue direction (Lemma 24) requires `G` regular, which isn't
+  established and which C1 is excluded from supplying — a missing-
+  hypothesis no-go, not a numerical one. Nordhaus-Gaddum spectral-radius
+  bound (Terpai): dominated by cycle 8's own tighter bound. Hoffman's
+  *coloring* bound: wrong object (large χ doesn't force large ω). One
+  thread left genuinely open rather than gated: recent (2025) small-
+  `|λ_min|`-implies-near-disjoint-cliques structure theorems, not
+  pursued to a verdict because their exact quantitative form wasn't
+  confirmed within scope. See
+  `research_log/0009-spectral-survey-joint-constraints.md`.
