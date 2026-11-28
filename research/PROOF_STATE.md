@@ -146,3 +146,20 @@ mckay.md`.
   (strengthening `λ_max` for the Turán route) is exhausted at the current
   level of established restrictions. See
   `research_log/0007-codegree-spectral-bound.md`.
+- 2026-11-28 (R55-008): checked whether `ω(G),α(G)≤4` jointly (via
+  `A+Ā=J-I`) force a contradiction. `λ_max` subadditivity + spectral
+  Turán on both sides: no-go, margin ~10 (needed `<42`, got `≥51.91`
+  at the achievable extremes), confirmed on real data as near-tight
+  against the *wrong* (universal, non-Ramsey-specific) floor, not the
+  Turán ceiling. Inertia subadditivity (`n_-(A)+n_-(Ā)≥42`): a correct
+  but provably *universal* fact (true for every 43-vertex graph, not
+  just Ramsey-free ones), so incapable of a Ramsey-specific contradiction
+  by construction; Cvetković's inertia bound reproduces cycle 6's
+  direction-mismatch when connected to `α,ω`. One thread left explicitly
+  open, not forced to a verdict: whether `ω(G)=4` is forced (a `K_4`
+  guaranteed to exist) in a way that moves the numbers via interlacing —
+  judged to need its own separate feasibility pass, not a short
+  derivation. **No-go overall; spectral methods built from this
+  program's degree/codegree restrictions now judged exhausted across
+  four cycles (0005-0008); recommend a non-spectral framework next.**
+  See `research_log/0008-joint-spectral-feasibility.md`.
