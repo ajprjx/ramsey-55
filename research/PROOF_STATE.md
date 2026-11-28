@@ -59,6 +59,19 @@ new mathematical result — its only value here is that it's machine-checked,
 and that it makes the `R(4,5) ≤ 25` dependency explicit instead of silently
 assumed.
 
+6. **Unconditionally:** `cliqueFree_tripleCommonNeighborhood` and
+   `card_tripleCommonNeighborhood_le_4` in
+   `Upper43/TripleCommonNeighborhood.lean` — for a triangle `{v,x,y}` of a
+   `(5,5)`-free graph, `N(v)∩N(x)∩N(y)` is an independent set of size
+   `≤4` (the natural `k=3` extension of items 4-5's `k=1,2` pattern).
+   Yields `K4(G)≤Triangles(G)` globally. **Not** combinable with any
+   existing or literature-available bound into a contradiction — the
+   needed triangle-count lower bound for `(4,5,d)`-graphs at `d=18..22`
+   does not exist in the literature (McKay-Radziszowski 1997 compute it
+   only for `d=23,24`, for a different theorem) and isn't derivable from
+   generic principles at this density (Goodman's bound is vacuous here).
+   See `research/campaigns/triangle-k4-distributions/`.
+
 ## What is NOT established
 
 - `R(5,5) ≤ 43` itself: no progress. Nothing below the degree-bound level has
@@ -183,3 +196,16 @@ mckay.md`.
   confirmed not speculative. **Spectral avenue now fully exhausted,
   zero open threads, across cycles 5-10.** See
   `research_log/0010-closing-entry4-spectral-exhausted.md`.
+- 2026-11-28 (new campaign, non-spectral, per explicit task): built a
+  minimal structural-restriction harness (`research/harness/`) for
+  triangle/K4 distributions, per option 1 of cycle 10's three decision
+  candidates. Proved a new unconditional `k=3` neighborhood-restriction
+  lemma (item 6 above); checked exactly against the full 328-graph
+  catalogue (tight, zero violations); audited McKay-Radziszowski 1997
+  directly and found their only matching triangle-count table covers
+  `n=23,24`, not the `n=18..24` this problem needs. NO-GO on the global
+  combination, with the missing ingredient named precisely rather than
+  left vague; two related hypotheses rejected at the feasibility gate
+  for reducing to the same missing mechanism or an existing bound. See
+  `research/campaigns/triangle-k4-distributions/REPORT.md` and
+  `research_log/0011-triangle-k4-harness.md`.
