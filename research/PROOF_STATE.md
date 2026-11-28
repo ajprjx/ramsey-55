@@ -122,3 +122,13 @@ mckay.md`.
   bounds vs. a Cauchy-Schwarz moment inequality); ruled out exactly, with
   a large, real-data-confirmed margin. See
   `research_log/0005-spectral-investigation.md`.
+- 2026-11-28 (R55-006): checked, symbolically by hand (no code needed),
+  whether Hoffman-type ratio bounds (incl. the Godsil-Newman non-regular
+  generalization) or the spectral Turán theorem (Guiduli/Nikiforov) force
+  `ω(G)≥5` or `α(G)≥5`. Neither does: Hoffman-type bounds are
+  categorically the wrong direction (they upper-bound `α`, never force it
+  large); spectral Turán fails by a clean, quantifiable margin (needs
+  `e(G)>693`, but the degree bound caps `e(G)≤516`). No escalation to
+  interlacing/theta/SDP, per the brief's conditional-escalation rule — the
+  initial approach produced no restriction to build on. See
+  `research_log/0006-direct-spectral-attack.md`.
