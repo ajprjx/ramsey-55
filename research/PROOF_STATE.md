@@ -132,3 +132,17 @@ mckay.md`.
   interlacing/theta/SDP, per the brief's conditional-escalation rule — the
   initial approach produced no restriction to build on. See
   `research_log/0006-direct-spectral-attack.md`.
+- 2026-11-28 (R55-007): checked whether degree+codegree data can
+  strengthen the `λ_max` lower bound enough to close cycle 6's gap
+  (needed `+3.82`, i.e. 16% relative). Degree-vector Rayleigh quotient:
+  real but ~100x-too-small improvement (`+0.03` to `+0.04`, validated on
+  real data). Fourth-moment ratio bound `λ1²≥tr(A⁴)/tr(A²)` via an
+  improved, codegree-sum-based `tr(A⁴)` lower bound: *weaker* than the
+  trivial bound, not stronger — confirmed on real data even using the
+  true `tr(A⁴)`, not just the estimate. Finding of note: the trivial
+  bound `2m/n` is already within ~0.2% of the true `λ_max` on every real
+  graph checked, suggesting little room exists for *any* `λ_max`
+  refinement at this degree/density profile. No-go; this spectral avenue
+  (strengthening `λ_max` for the Turán route) is exhausted at the current
+  level of established restrictions. See
+  `research_log/0007-codegree-spectral-bound.md`.
