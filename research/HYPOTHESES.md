@@ -50,10 +50,27 @@ bare degree bound — at that point, discharging H1 in Lean may become the
 higher-value task in its own right (see `PROOF_STATE.md`'s task-selection
 criteria).
 
-## H2 — none yet
+## H2 — C1: every `(5,5,42)`-graph has degree in `[19,22]`
 
-No other hypotheses have been introduced. (Reserved section; update if the
-pointed-graph/gluing work introduces more, e.g. specific small Ramsey values
-`R(4,4)=18`, `R(3,5)=14`, etc., which the Angeltveit–McKay method also
-leans on at various points and which should each get the same treatment —
-checked against existing formalizations before being assumed.)
+**Used by:** `degree_tight_43` in
+`LeapsInBounds/Proofs/Upper43/DegreeBootstrap.lean`, as an explicit function
+argument. Full detail, data, and a documented failed proof attempt:
+`research/conjectures/C1-degree-19-22.md`.
+
+**Mathematical status: open.** True for all 656 known examples (confirmed
+directly against the real catalogue, not a secondary summary — see the
+conjecture file). McKay & Radziszowski (1997) report it as an empirical
+observation about their catalogue, explicitly not as a theorem, and their
+catalogue's completeness is itself only conjectured. Tried the natural
+proof route (excess-identity + `E(4,5,n)`/`e(4,5,n)` linear relaxation) and
+found it too loose to decide the question either way.
+
+**Formal status:** stated as an explicit hypothesis only; not attempted as
+a target for proof or refutation beyond the relaxation above. Not known to
+be true or false in general (only empirically true for the known 656).
+
+**Why it's tracked separately from H1:** H1 (`R(4,5)≤25`) is a settled
+mathematical fact with no Lean proof yet. H2 (C1) is not even settled
+mathematically — it's an open conjecture this research program raised
+itself. Do not conflate "no Lean proof" (H1's situation) with "no proof at
+all, possibly false" (H2's situation) when deciding what to work on next.

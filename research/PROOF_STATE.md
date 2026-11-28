@@ -21,6 +21,16 @@ building on anything here.
    axiom — see every call site):
    - `degree_le_24`, `degree_ge`, `degree_ge_18`: the standard
      `18 ≤ d(v) ≤ 24` degree bound for a hypothetical (5,5,43)-graph.
+3. **Conditionally, on two hypotheses** (`Ramsey.UpperBound 4 5 25` again,
+   plus a new one, `C1`): `degree_tight_43` in `Upper43/DegreeBootstrap.lean`
+   — if every `(5,5,42)`-graph has degree in `[19,22]` (`C1` — true for all
+   656 known examples, but an open conjecture, not a literature theorem;
+   see `research/conjectures/C1-degree-19-22.md`), then every hypothetical
+   `(5,5,43)`-graph does too, tightening `[18,24]` to `[19,22]`. This is
+   **not** gluing/SAT/LP — a one-step vertex-deletion argument. `C1` itself
+   is neither proved nor refuted; a natural proof attempt (excess-identity
+   LP relaxation) was tried and found insufficient — see the conjecture
+   file for the real numbers.
 
 This is exactly the standard first step every published `R(5,5)` upper-bound
 paper (McKay–Radziszowski, Angeltveit–McKay) takes. It is bookkeeping, not a
@@ -75,3 +85,8 @@ mckay.md`.
   (direct PDF extraction, not a secondhand summary, after catching a bad
   first-pass summary with invented terminology). Finding above. See
   `research_log/0002-reading-angeltveit-mckay.md`.
+- 2026-11-28: found and tested a non-gluing candidate (C1, the n=42 degree
+  range `[19,22]`) against the real 656-graph catalogue; proved the
+  conditional bootstrap to n=43 in Lean; found the natural proof attempt
+  for C1 itself insufficient. See `research_log/0003-C1-degree-conjecture.md`
+  and `research/conjectures/C1-degree-19-22.md`.
