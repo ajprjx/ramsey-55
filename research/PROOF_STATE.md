@@ -52,9 +52,26 @@ actually been built; they'll be added when (if) there's real content for
 them. Right now: one Lean file, one research log, this file, and the
 dependency/hypothesis tracking below.
 
+## Why this is hard (not a rhetorical caveat — a sourced finding)
+
+Angeltveit & McKay's own paper (arXiv:2409.15709, Section 8, verbatim):
+*"We believe that future improvements to the upper bound on R(5,5) will
+need new theoretical insights, as an excessive amount of computer time
+would be required to apply the same method."* Getting from 48 to 46 cost
+the two authors a combined ~80 CPU-years (independent SAT-solver-based
+implementations). This is not a reason to never try; it is a reason not to
+build LP/SAT/enumeration infrastructure that mimics their method expecting
+it to reach 43 — the people who wrote that method say it won't, and they
+are the ones who would know. See `research_log/0002-reading-angeltveit-
+mckay.md`.
+
 ## History
 
 - 2026-11-28: R55-001 executed. Structural neighborhood lemma proved
   unconditionally; degree bound proved conditional on `R(4,5) ≤ 25`;
   identified that this dependency has no Lean formalization anywhere. See
   `research_log/0001-r55-001.md`.
+- 2026-11-28: read Angeltveit–McKay's actual R(5,5)≤46 paper in full
+  (direct PDF extraction, not a secondhand summary, after catching a bad
+  first-pass summary with invented terminology). Finding above. See
+  `research_log/0002-reading-angeltveit-mckay.md`.
