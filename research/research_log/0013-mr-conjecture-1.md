@@ -1,3 +1,9 @@
+**Correction (cycle 14):** §4's byproduct identity (`Σ_v[...]=0`)
+wrongly assumed non-neighborhoods are `K4`-free. They are not — only
+independent-4-set-free (checked directly against `Basic.lean`). See
+`research_log/0014-theorem22-m4-cycle1.md` for the correction and the
+new bound derived from fixing it.
+
 # Research log 0013 — McKay–Radziszowski Conjecture 1
 
 **Starting commit:** `424a554`. Narrowly scoped investigation per

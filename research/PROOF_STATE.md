@@ -71,6 +71,20 @@ assumed.
    only for `d=23,24`, for a different theorem) and isn't derivable from
    generic principles at this density (Goodman's bound is vacuous here).
    See `research/campaigns/triangle-k4-distributions/`.
+7. **Mathematically proved (by hand, not yet formalized in Lean — not
+   warranted, see below):** for a hypothetical `(5,5,n)`-free graph's
+   neighborhood `N(v)`, `(1/2)·paws(N(v)) + (4/3)·diamonds(N(v)) ≤
+   (d(v)/2)·triangles(N(v))`, unconditional. Derived from `K4`-freeness
+   of `N(v)` (item 1) plus the triple-common-neighborhood bound (item
+   6), via a per-triangle combinatorial split. Combined with the
+   conditional `[18,24]` degree bound, falls short of a contradiction
+   by a small, precisely quantified margin (`0.75` per triangle at the
+   best case, `d=24`) — not closed; see
+   `research/campaigns/theorem22-m4-specialization/`. Also corrects an
+   error from the same investigation's first pass: non-neighborhoods
+   are **not** `K4`-free (only independent-4-set-free) — a claim
+   repeated across cycles 13 and the task that introduced this cycle,
+   caught and fixed here.
 
 ## What is NOT established
 
@@ -238,3 +252,20 @@ mckay.md`.
   already has (cycle 1) — flagged for a future cycle, not developed
   further here. See `research/campaigns/mr-conjecture-1/REPORT.md` and
   `research_log/0013-mr-conjecture-1.md`.
+- 2026-11-28 (exploiting the m=4 Theorem 2.2 identity, cycle 1/3):
+  **caught and corrected a real error** from cycle 13 — non-
+  neighborhoods are not `K4`-free (only independent-4-set-free; checked
+  directly against `Basic.lean`), so cycle 13's byproduct identity was
+  wrong (`=0` should be `Σk4(nonN(v))≥0`). Derived a new unconditional
+  lemma from the corrected identity: `(1/2)p(N(v))+(4/3)q(N(v)) ≤
+  (d(v)/2)t(N(v))` (per-triangle combinatorics + cycle 11's triple
+  bound). Combined with the conditional `[18,24]` degree bound, falls
+  short of a contradiction by `0.75` (per `t(N(v))`) at `d=24` — real
+  data shows a striking monotonic trend (positive at `d=19..21`,
+  crossing to slightly negative at `d=22`) suggesting real margin at
+  `d=23,24`, but this is `n=42` extrapolation, not `n=43` proof; no
+  sharper bound was found despite two attempts. **Borderline result,
+  not a clean no-go** — see `research/campaigns/
+  theorem22-m4-specialization/REPORT.md` and
+  `research_log/0014-theorem22-m4-cycle1.md` for the precisely scoped
+  recommendation on any cycle 2.

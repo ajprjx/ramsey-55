@@ -1,3 +1,13 @@
+**Correction (cycle 14, `research_log/0014-theorem22-m4-cycle1.md`):**
+the Phase-4 byproduct identity below (`Σ_v[...] = 0`) is **wrong** — it
+assumed non-neighborhoods are `K4`-free, which is false (they are only
+independent-4-set-free; checked directly against `Basic.lean`'s
+`cliqueFree_nonNeighborhood`). The corrected form is
+`Σ_v k4(nonN(v)) = Σ_v[...]` (an inequality in effect, not `=0`), and
+cycle 14 derives a genuinely new bound using it. The rest of this
+report (Phases 1-3, the independence argument) is unaffected — only the
+Phase 4/5 "byproduct identity" claim needs this correction.
+
 # Investigation: McKay–Radziszowski Conjecture 1 (1997)
 
 Narrowly scoped, per task. No LP, no motif-catalogue expansion, no SAT,
