@@ -222,3 +222,19 @@ mckay.md`.
   discharging it changes only the trust footnote, not what's derivable.
   **Decision: defer.** See `HYPOTHESES.md` H1 entry and
   `research_log/0012-h1-feasibility-audit.md`.
+- 2026-11-28 (McKay-Radziszowski Conjecture 1 investigation, narrowly
+  scoped, no new campaign infrastructure): confirmed the conjecture is
+  **already proven** (Engström 2010, arXiv:1002.4304 — read directly,
+  not from cycle 11's earlier unrelated fetch of the same paper);
+  independently re-verified exactly on 1968 graphs (all 1252
+  non-isomorphic graphs `≤7` vertices, 60 random, the full 656-graph
+  catalogue+complements), zero violations. Checked: it does **not**
+  simplify under `(5,5)`-freeness (no `K4` term to vanish), so it adds
+  no new leverage once specialized — a materially larger version of
+  cycle 11's literature gap (six under-studied motif families, not
+  one). Byproduct: independently derived and verified a new,
+  unconditional `m=4` specialization of the already-proven Theorem 2.2,
+  which *does* collapse via the same `K4`-freeness fact this program
+  already has (cycle 1) — flagged for a future cycle, not developed
+  further here. See `research/campaigns/mr-conjecture-1/REPORT.md` and
+  `research_log/0013-mr-conjecture-1.md`.
