@@ -201,3 +201,48 @@ focused attempt does not find it, close this direction entirely — the
 empirical trend, however clean, is extrapolated from the wrong degree
 range (`n=42` at `d\le22`, not `n=43` at `d\ge23`) and must not be
 mistaken for evidence on its own.
+
+---
+
+## Cycle 2: closing the direction
+
+Re-scoped to exactly the one question cycle 1 left open. Two hand-derived
+tightening attempts:
+
+1. **Merging the three pair-independent-sets** (`S_ab`, `S_ac`, `S_bc`,
+   each `≤3` after excluding the opposite triangle vertex, already how
+   `c_T≤9` was derived) into one larger forced independent set, which
+   would push `c_T` below `9`. They don't merge — cross-group adjacency
+   is unconstrained, so the three `≤3` bounds stay separate. No
+   improvement.
+2. **Triangle-freeness of `b_T^x`** (externals adjacent to exactly one
+   fixed vertex `x` of `T`): genuinely new — a triangle inside `b_T^a`
+   plus `{v,a}` would be a forbidden `K5`. Combined with `b` or `c`
+   (both non-adjacent to all of `b_T^a`) and `α(N(v))≤4`, gives
+   `α(b_T^a)≤3`. Triangle-free + independence-`≤3` gives, via the
+   classical `R(3,4)=9`, `|b_T^a|≤8` (same for `b`,`c` roles). Real, but
+   `8+8+8=24` doesn't bind against the trivial `b_T≤d-3≤21` — never the
+   active constraint.
+
+Neither hand route improved the bound, so — per instruction, computation
+for falsification, not as a substitute for derivation — checked the
+bound directly against every real triangle in the catalogue
+(`cycle2/per_triangle.py`, exact integer arithmetic). **Result: the bound
+is attained with exact equality by a real triangle at `d=22`** (witness:
+catalogue graph `0`, vertex `39`, triangle `{9,30,40}` in `N(39)`,
+`a_T=0, b_T=10, c_T=9`, giving `(1/2)(10)+(2/3)(9)=11=d/2` exactly — the
+unique LP-optimal integer point, realized, not approximated). The same
+exact-equality phenomenon occurs at `d=19,20,21` too (every observed
+degree). This is a genuine falsification: **no inequality strictly
+sharper than this one, applied uniformly to every triangle, can be
+true.** The caveat that the witness is at `n=42` not `n=43` doesn't
+rescue the question — the bound is a statement about `(d,b_T,c_T)` alone
+and references `n` nowhere, so there is no structural reason to expect
+`d=23,24` to behave differently.
+
+**Decision: direction closed.** The short, focused attempt specified by
+cycle 1 did not find a sharper bound, and in fact positively ruled one
+out. Per the agent-loop policy ("stop early when the direction is a
+no-go"; "do not repeat failed inequalities with different constants"),
+**no cycle 3 is run.** Full detail in
+`research_log/0015-theorem22-m4-cycle2-closed.md`.

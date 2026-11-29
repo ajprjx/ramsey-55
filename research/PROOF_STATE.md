@@ -86,6 +86,19 @@ assumed.
    repeated across cycles 13 and the task that introduced this cycle,
    caught and fixed here.
 
+   **Closed, cycle 2 (`research_log/0015`):** checked whether this
+   per-triangle bound admits a sharper version (the one narrowly-scoped
+   follow-up question left open above). It does not — and provably so,
+   not just "none found": real `(5,5,42)`-free graphs contain triangles
+   that meet the bound with **exact equality** (witness: catalogue
+   graph `0`, vertex `39`, `d=22`, triangle `{9,30,40}`,
+   `a_T=0,b_T=10,c_T=9`), at every observed degree including `d=22`, one
+   of the exact target degrees. No uniform per-triangle improvement can
+   exist. This direction is closed; no cycle 3 was run (the agent-loop
+   policy's "stop early when the direction is a no-go" applies, and
+   running a third cycle on the same inequality would violate its "do
+   not repeat failed inequalities" rule).
+
 ## What is NOT established
 
 - `R(5,5) ≤ 43` itself: no progress. Nothing below the degree-bound level has
@@ -269,3 +282,15 @@ mckay.md`.
   theorem22-m4-specialization/REPORT.md` and
   `research_log/0014-theorem22-m4-cycle1.md` for the precisely scoped
   recommendation on any cycle 2.
+- 2026-11-28 (exploiting the m=4 Theorem 2.2 identity, cycle 2/3, closed):
+  narrowly re-scoped to cycle 1's own one open question — can the
+  per-triangle bound be sharpened by ~15% at `d∈{22,23,24}`? Two hand
+  attempts (merging pair-independent-sets; triangle-free+R(3,4)=9 bound
+  on single-vertex-adjacent externals) found nothing that binds.
+  Computational falsification then showed the bound is **exactly tight**
+  on real data: a real triangle in a real `(5,5,42)`-free graph (`d=22`)
+  meets it with equality, so no uniform sharpening can exist — a
+  decisive negative result, not an absence of one. **Direction closed.**
+  No cycle 3 run, per the agent-loop policy's stop-early rule. See
+  `research/campaigns/theorem22-m4-specialization/REPORT.md` (cycle 2
+  section) and `research_log/0015-theorem22-m4-cycle2-closed.md`.
