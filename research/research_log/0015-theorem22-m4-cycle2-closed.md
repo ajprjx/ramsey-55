@@ -1,5 +1,10 @@
 # Research log 0015 — m=4 Theorem 2.2 exploitation, cycle 2/3: closed
 
+**Clarification (cycle 16 audit):** in the witness below, `19=a_T+b_T+c_T`
+is the budget constraint `d−3`, and `11` is the *weighted* value
+`(1/2)b_T+(2/3)c_T`. Re-verified independently; the certificate is
+correct. See `research/campaigns/edge-rooted/REPORT.md` Phase 0.
+
 **Starting commit:** `ed5a24b`. Scope per cycle 1's own recommendation,
 narrowed to exactly one question, no wider reopening.
 

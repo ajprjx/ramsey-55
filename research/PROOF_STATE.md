@@ -294,3 +294,14 @@ mckay.md`.
   No cycle 3 run, per the agent-loop policy's stop-early rule. See
   `research/campaigns/theorem22-m4-specialization/REPORT.md` (cycle 2
   section) and `research_log/0015-theorem22-m4-cycle2-closed.md`.
+- 2026-11-28 (edge-rooted structural restrictions, cycle 1, closed):
+  audited the cycle-2 witness; it is correct (`19` is the budget `d−3`,
+  `11` is the weighted bound). Proved an exact characterization: for an
+  edge `uv`, `G` is `(5,5)`-free iff `G−{u,v}` is, plus five region
+  conditions. So the only genuinely joint information is the `A–B` and
+  `C–D` adjacency, constrained only by `G−{u,v}`. Summed over edges, these
+  equal `4·#C4` and `#paws` exactly (closed subgraph-counting territory).
+  This decomposition is the frame of Angeltveit–McKay's gluing method
+  (see `0002`), not a new idea. No case eliminated; direction closed.
+  See `research/campaigns/edge-rooted/REPORT.md` and
+  `research_log/0016-edge-rooted-closed.md`.
