@@ -336,3 +336,14 @@ mckay.md`.
   and the catalogue gives no handle on it. See
   `research/campaigns/catalogue-reconstruction/REPORT.md` and
   `research_log/0019-catalogue-reconstruction.md`.
+- 2026-11-29 (global degree parity at n = 43, STOP): Theorem P (proved,
+  given H1): a (5,5,43)-graph or its complement has a vertex of degree 22
+  or 24. It follows from the handshake lemma, since 43 is odd and
+  d ↦ 42 − d preserves parity. Hence R(5,5) ≤ 43 ⟺ (no vertex of degree
+  24) ∧ (no vertex of degree 22); given C1, the degree-22 case alone
+  suffices. The technique is prior art (MR95; Gauthier–Brown 2024,
+  Lemmas 5–7). A degree-24 rooted SAT pilot went undecided after 900 s per
+  instance (more than 10 CPU-years over the 352,366 R(4,5,24)
+  neighbourhoods). The degree-22 case needs an R(4,5,22) census (≈10¹⁵
+  graphs, never done). See `research/campaigns/parity-degree/REPORT.md` and
+  `research_log/0020-parity-degree-stop.md`.
