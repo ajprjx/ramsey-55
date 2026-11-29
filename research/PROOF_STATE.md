@@ -305,3 +305,14 @@ mckay.md`.
   (see `0002`), not a new idea. No case eliminated; direction closed.
   See `research/campaigns/edge-rooted/REPORT.md` and
   `research_log/0016-edge-rooted-closed.md`.
+- 2026-11-28 (rooted flag-algebra SDP, closed at gate): reproduced the
+  Lidický–Pfender R(3,6) ≤ 18 bound (order 8) with an exact rational PSD
+  certificate, using their generator, CSDP built from source, and a Python
+  port of their rounding. Rooted (5,5,42) degree models, both sound
+  against the catalogue: the root-blob encoding is trivially weak (deg ≤ 41,
+  diluted root), and the neighbourhood-coloured encoding gives a certified
+  d ≤ 35 at order 6. Order 7 is infeasible (≈78 GB). That's weaker than the
+  known d ≤ 24 and far from 22. The R(4,5) calibration (≤ 29 at order 7)
+  shows the relaxation lacks R(4,5)-level global information. See
+  `research/campaigns/sdp-rooted/REPORT.md` and
+  `research_log/0017-sdp-rooted-degree.md`.
