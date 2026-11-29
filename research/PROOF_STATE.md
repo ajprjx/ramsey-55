@@ -316,3 +316,12 @@ mckay.md`.
   shows the relaxation lacks R(4,5)-level global information. See
   `research/campaigns/sdp-rooted/REPORT.md` and
   `research_log/0017-sdp-rooted-degree.md`.
+- 2026-11-28 (neighbourhood structure and overlap compatibility, closed at
+  gate): extracted the universally valid structure of R(4,5)=25 from
+  McKay–Radziszowski 1995. All 27,552 real neighbourhoods pass. The
+  uniqueness of the (3,5,13)-graph is confirmed on 6,072 real overlaps.
+  Pairwise gluing is nearly unconstrained: mixed admissible pairs were
+  40/40 compatible, with 2,080/2,080 gluings SAT, so the rigidity comes
+  from the global remainder D. The candidate space at d ∈ [18,22] is
+  10¹⁵–10¹⁹ (4,5,d)-types. See `research/campaigns/nbhd-overlap/REPORT.md`
+  and `research_log/0018-nbhd-overlap-closed.md`.

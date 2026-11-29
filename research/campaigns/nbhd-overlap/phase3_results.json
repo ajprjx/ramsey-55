@@ -1,0 +1,966 @@
+{
+ "pair": [
+  {
+   "|A|,|B|,|C|": [
+    8,
+    9,
+    10
+   ],
+   "free pairs": 72,
+   "forced": 11,
+   "forced fraction": 0.1528,
+   "completions (capped)": ">=2000",
+   "graph": 68
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    9,
+    10
+   ],
+   "free pairs": 81,
+   "forced": 9,
+   "forced fraction": 0.1111,
+   "completions (capped)": ">=2000",
+   "graph": 60
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    13,
+    7
+   ],
+   "free pairs": 156,
+   "forced": 20,
+   "forced fraction": 0.1282,
+   "completions (capped)": ">=2000",
+   "graph": 194
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    9
+   ],
+   "free pairs": 110,
+   "forced": 12,
+   "forced fraction": 0.1091,
+   "completions (capped)": ">=2000",
+   "graph": 14
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    11,
+    9
+   ],
+   "free pairs": 99,
+   "forced": 4,
+   "forced fraction": 0.0404,
+   "completions (capped)": ">=2000",
+   "graph": 311
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    11,
+    10
+   ],
+   "free pairs": 99,
+   "forced": 9,
+   "forced fraction": 0.0909,
+   "completions (capped)": ">=2000",
+   "graph": 136
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    7,
+    11
+   ],
+   "free pairs": 49,
+   "forced": 0,
+   "forced fraction": 0.0,
+   "completions (capped)": ">=2000",
+   "graph": 52
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    8
+   ],
+   "free pairs": 110,
+   "forced": 6,
+   "forced fraction": 0.0545,
+   "completions (capped)": ">=2000",
+   "graph": 13
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    12,
+    8
+   ],
+   "free pairs": 120,
+   "forced": 20,
+   "forced fraction": 0.1667,
+   "completions (capped)": ">=2000",
+   "graph": 110
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    12,
+    8
+   ],
+   "free pairs": 144,
+   "forced": 59,
+   "forced fraction": 0.4097,
+   "completions (capped)": ">=2000",
+   "graph": 113
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    11,
+    8
+   ],
+   "free pairs": 132,
+   "forced": 34,
+   "forced fraction": 0.2576,
+   "completions (capped)": ">=2000",
+   "graph": 119
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    13,
+    8
+   ],
+   "free pairs": 156,
+   "forced": 11,
+   "forced fraction": 0.0705,
+   "completions (capped)": ">=2000",
+   "graph": 148
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    13,
+    8
+   ],
+   "free pairs": 156,
+   "forced": 69,
+   "forced fraction": 0.4423,
+   "completions (capped)": ">=2000",
+   "graph": 51
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    10,
+    10
+   ],
+   "free pairs": 100,
+   "forced": 15,
+   "forced fraction": 0.15,
+   "completions (capped)": ">=2000",
+   "graph": 170
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    7,
+    12
+   ],
+   "free pairs": 49,
+   "forced": 1,
+   "forced fraction": 0.0204,
+   "completions (capped)": ">=2000",
+   "graph": 259
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    10,
+    10
+   ],
+   "free pairs": 100,
+   "forced": 10,
+   "forced fraction": 0.1,
+   "completions (capped)": ">=2000",
+   "graph": 145
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    12,
+    9
+   ],
+   "free pairs": 108,
+   "forced": 17,
+   "forced fraction": 0.1574,
+   "completions (capped)": ">=2000",
+   "graph": 201
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    9
+   ],
+   "free pairs": 110,
+   "forced": 7,
+   "forced fraction": 0.0636,
+   "completions (capped)": ">=2000",
+   "graph": 124
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    12,
+    8
+   ],
+   "free pairs": 144,
+   "forced": 68,
+   "forced fraction": 0.4722,
+   "completions (capped)": ">=2000",
+   "graph": 88
+  },
+  {
+   "|A|,|B|,|C|": [
+    6,
+    6,
+    12
+   ],
+   "free pairs": 36,
+   "forced": 0,
+   "forced fraction": 0.0,
+   "completions (capped)": ">=2000",
+   "graph": 224
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    8,
+    12
+   ],
+   "free pairs": 56,
+   "forced": 7,
+   "forced fraction": 0.125,
+   "completions (capped)": ">=2000",
+   "graph": 266
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    8,
+    11
+   ],
+   "free pairs": 72,
+   "forced": 6,
+   "forced fraction": 0.0833,
+   "completions (capped)": ">=2000",
+   "graph": 15
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    10,
+    9
+   ],
+   "free pairs": 120,
+   "forced": 24,
+   "forced fraction": 0.2,
+   "completions (capped)": ">=2000",
+   "graph": 303
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    10,
+    9
+   ],
+   "free pairs": 90,
+   "forced": 6,
+   "forced fraction": 0.0667,
+   "completions (capped)": ">=2000",
+   "graph": 86
+  },
+  {
+   "|A|,|B|,|C|": [
+    8,
+    7,
+    12
+   ],
+   "free pairs": 56,
+   "forced": 5,
+   "forced fraction": 0.0893,
+   "completions (capped)": ">=2000",
+   "graph": 276
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    10,
+    9
+   ],
+   "free pairs": 120,
+   "forced": 14,
+   "forced fraction": 0.1167,
+   "completions (capped)": ">=2000",
+   "graph": 207
+  },
+  {
+   "|A|,|B|,|C|": [
+    8,
+    8,
+    13
+   ],
+   "free pairs": 64,
+   "forced": 10,
+   "forced fraction": 0.1562,
+   "completions (capped)": ">=2000",
+   "graph": 235
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    9
+   ],
+   "free pairs": 110,
+   "forced": 18,
+   "forced fraction": 0.1636,
+   "completions (capped)": ">=2000",
+   "graph": 2
+  },
+  {
+   "|A|,|B|,|C|": [
+    11,
+    12,
+    8
+   ],
+   "free pairs": 132,
+   "forced": 3,
+   "forced fraction": 0.0227,
+   "completions (capped)": ">=2000",
+   "graph": 265
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    12,
+    7
+   ],
+   "free pairs": 156,
+   "forced": 4,
+   "forced fraction": 0.0256,
+   "completions (capped)": ">=2000",
+   "graph": 28
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    10,
+    9
+   ],
+   "free pairs": 100,
+   "forced": 15,
+   "forced fraction": 0.15,
+   "completions (capped)": ">=2000",
+   "graph": 283
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    12,
+    7
+   ],
+   "free pairs": 156,
+   "forced": 69,
+   "forced fraction": 0.4423,
+   "completions (capped)": ">=2000",
+   "graph": 248
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    12,
+    8
+   ],
+   "free pairs": 156,
+   "forced": 115,
+   "forced fraction": 0.7372,
+   "completions (capped)": ">=2000",
+   "graph": 0
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    9,
+    11
+   ],
+   "free pairs": 90,
+   "forced": 15,
+   "forced fraction": 0.1667,
+   "completions (capped)": ">=2000",
+   "graph": 169
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    9,
+    11
+   ],
+   "free pairs": 63,
+   "forced": 0,
+   "forced fraction": 0.0,
+   "completions (capped)": ">=2000",
+   "graph": 325
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    9,
+    9
+   ],
+   "free pairs": 90,
+   "forced": 1,
+   "forced fraction": 0.0111,
+   "completions (capped)": ">=2000",
+   "graph": 46
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    11,
+    8
+   ],
+   "free pairs": 143,
+   "forced": 12,
+   "forced fraction": 0.0839,
+   "completions (capped)": ">=2000",
+   "graph": 36
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    9,
+    10
+   ],
+   "free pairs": 81,
+   "forced": 10,
+   "forced fraction": 0.1235,
+   "completions (capped)": ">=2000",
+   "graph": 7
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    11,
+    9
+   ],
+   "free pairs": 99,
+   "forced": 9,
+   "forced fraction": 0.0909,
+   "completions (capped)": ">=2000",
+   "graph": 137
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    10,
+    11
+   ],
+   "free pairs": 90,
+   "forced": 10,
+   "forced fraction": 0.1111,
+   "completions (capped)": ">=2000",
+   "graph": 176
+  }
+ ],
+ "full": [
+  {
+   "|A|,|B|,|C|": [
+    8,
+    9,
+    10
+   ],
+   "free pairs": 72,
+   "forced": 72,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 68
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    9,
+    10
+   ],
+   "free pairs": 81,
+   "forced": 77,
+   "forced fraction": 0.9506,
+   "completions (capped)": 16,
+   "graph": 60
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    13,
+    7
+   ],
+   "free pairs": 156,
+   "forced": 153,
+   "forced fraction": 0.9808,
+   "completions (capped)": 8,
+   "graph": 194
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    9
+   ],
+   "free pairs": 110,
+   "forced": 110,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 14
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    11,
+    9
+   ],
+   "free pairs": 99,
+   "forced": 99,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 311
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    11,
+    10
+   ],
+   "free pairs": 99,
+   "forced": 97,
+   "forced fraction": 0.9798,
+   "completions (capped)": 4,
+   "graph": 136
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    7,
+    11
+   ],
+   "free pairs": 49,
+   "forced": 49,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 52
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    8
+   ],
+   "free pairs": 110,
+   "forced": 109,
+   "forced fraction": 0.9909,
+   "completions (capped)": 2,
+   "graph": 13
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    12,
+    8
+   ],
+   "free pairs": 120,
+   "forced": 119,
+   "forced fraction": 0.9917,
+   "completions (capped)": 2,
+   "graph": 110
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    12,
+    8
+   ],
+   "free pairs": 144,
+   "forced": 143,
+   "forced fraction": 0.9931,
+   "completions (capped)": 2,
+   "graph": 113
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    11,
+    8
+   ],
+   "free pairs": 132,
+   "forced": 132,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 119
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    13,
+    8
+   ],
+   "free pairs": 156,
+   "forced": 148,
+   "forced fraction": 0.9487,
+   "completions (capped)": 16,
+   "graph": 148
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    13,
+    8
+   ],
+   "free pairs": 156,
+   "forced": 156,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 51
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    10,
+    10
+   ],
+   "free pairs": 100,
+   "forced": 99,
+   "forced fraction": 0.99,
+   "completions (capped)": 2,
+   "graph": 170
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    7,
+    12
+   ],
+   "free pairs": 49,
+   "forced": 49,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 259
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    10,
+    10
+   ],
+   "free pairs": 100,
+   "forced": 99,
+   "forced fraction": 0.99,
+   "completions (capped)": 2,
+   "graph": 145
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    12,
+    9
+   ],
+   "free pairs": 108,
+   "forced": 107,
+   "forced fraction": 0.9907,
+   "completions (capped)": 2,
+   "graph": 201
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    9
+   ],
+   "free pairs": 110,
+   "forced": 109,
+   "forced fraction": 0.9909,
+   "completions (capped)": 2,
+   "graph": 124
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    12,
+    8
+   ],
+   "free pairs": 144,
+   "forced": 143,
+   "forced fraction": 0.9931,
+   "completions (capped)": 2,
+   "graph": 88
+  },
+  {
+   "|A|,|B|,|C|": [
+    6,
+    6,
+    12
+   ],
+   "free pairs": 36,
+   "forced": 36,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 224
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    8,
+    12
+   ],
+   "free pairs": 56,
+   "forced": 54,
+   "forced fraction": 0.9643,
+   "completions (capped)": 4,
+   "graph": 266
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    8,
+    11
+   ],
+   "free pairs": 72,
+   "forced": 72,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 15
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    10,
+    9
+   ],
+   "free pairs": 120,
+   "forced": 119,
+   "forced fraction": 0.9917,
+   "completions (capped)": 2,
+   "graph": 303
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    10,
+    9
+   ],
+   "free pairs": 90,
+   "forced": 90,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 86
+  },
+  {
+   "|A|,|B|,|C|": [
+    8,
+    7,
+    12
+   ],
+   "free pairs": 56,
+   "forced": 56,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 276
+  },
+  {
+   "|A|,|B|,|C|": [
+    12,
+    10,
+    9
+   ],
+   "free pairs": 120,
+   "forced": 118,
+   "forced fraction": 0.9833,
+   "completions (capped)": 4,
+   "graph": 207
+  },
+  {
+   "|A|,|B|,|C|": [
+    8,
+    8,
+    13
+   ],
+   "free pairs": 64,
+   "forced": 62,
+   "forced fraction": 0.9688,
+   "completions (capped)": 3,
+   "graph": 235
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    11,
+    9
+   ],
+   "free pairs": 110,
+   "forced": 108,
+   "forced fraction": 0.9818,
+   "completions (capped)": 4,
+   "graph": 2
+  },
+  {
+   "|A|,|B|,|C|": [
+    11,
+    12,
+    8
+   ],
+   "free pairs": 132,
+   "forced": 129,
+   "forced fraction": 0.9773,
+   "completions (capped)": 5,
+   "graph": 265
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    12,
+    7
+   ],
+   "free pairs": 156,
+   "forced": 155,
+   "forced fraction": 0.9936,
+   "completions (capped)": 2,
+   "graph": 28
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    10,
+    9
+   ],
+   "free pairs": 100,
+   "forced": 98,
+   "forced fraction": 0.98,
+   "completions (capped)": 4,
+   "graph": 283
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    12,
+    7
+   ],
+   "free pairs": 156,
+   "forced": 154,
+   "forced fraction": 0.9872,
+   "completions (capped)": 4,
+   "graph": 248
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    12,
+    8
+   ],
+   "free pairs": 156,
+   "forced": 156,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 0
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    9,
+    11
+   ],
+   "free pairs": 90,
+   "forced": 90,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 169
+  },
+  {
+   "|A|,|B|,|C|": [
+    7,
+    9,
+    11
+   ],
+   "free pairs": 63,
+   "forced": 62,
+   "forced fraction": 0.9841,
+   "completions (capped)": 2,
+   "graph": 325
+  },
+  {
+   "|A|,|B|,|C|": [
+    10,
+    9,
+    9
+   ],
+   "free pairs": 90,
+   "forced": 90,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 46
+  },
+  {
+   "|A|,|B|,|C|": [
+    13,
+    11,
+    8
+   ],
+   "free pairs": 143,
+   "forced": 142,
+   "forced fraction": 0.993,
+   "completions (capped)": 2,
+   "graph": 36
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    9,
+    10
+   ],
+   "free pairs": 81,
+   "forced": 80,
+   "forced fraction": 0.9877,
+   "completions (capped)": 2,
+   "graph": 7
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    11,
+    9
+   ],
+   "free pairs": 99,
+   "forced": 99,
+   "forced fraction": 1.0,
+   "completions (capped)": 1,
+   "graph": 137
+  },
+  {
+   "|A|,|B|,|C|": [
+    9,
+    10,
+    11
+   ],
+   "free pairs": 90,
+   "forced": 89,
+   "forced fraction": 0.9889,
+   "completions (capped)": 2,
+   "graph": 176
+  }
+ ]
+}

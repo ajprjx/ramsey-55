@@ -1,0 +1,266 @@
+{
+ "mixed": [
+  {
+   "g1": 306,
+   "g2": 133,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 373,
+   "g2": 584,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 43,
+   "g2": 66,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 504,
+   "g2": 84,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 348,
+   "g2": 537,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 52,
+   "g2": 477,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 198,
+   "g2": 33,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 78,
+   "g2": 407,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 390,
+   "g2": 63,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 225,
+   "g2": 81,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 515,
+   "g2": 398,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 53,
+   "g2": 525,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 111,
+   "g2": 207,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 570,
+   "g2": 567,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 537,
+   "g2": 55,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 533,
+   "g2": 539,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 375,
+   "g2": 44,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 205,
+   "g2": 41,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 519,
+   "g2": 119,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 273,
+   "g2": 391,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 128,
+   "g2": 508,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 105,
+   "g2": 529,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 294,
+   "g2": 521,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 611,
+   "g2": 163,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 92,
+   "g2": 536,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 529,
+   "g2": 576,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 168,
+   "g2": 353,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 87,
+   "g2": 513,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 633,
+   "g2": 57,
+   "isomorphisms": 52,
+   "SAT gluings": 51
+  },
+  {
+   "g1": 525,
+   "g2": 53,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 562,
+   "g2": 190,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 467,
+   "g2": 610,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 500,
+   "g2": 401,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 298,
+   "g2": 441,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 539,
+   "g2": 430,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 345,
+   "g2": 286,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 233,
+   "g2": 163,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 623,
+   "g2": 229,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 74,
+   "g2": 531,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  },
+  {
+   "g1": 286,
+   "g2": 494,
+   "isomorphisms": 52,
+   "SAT gluings": 52
+  }
+ ],
+ "control": [
+  {
+   "g": 466,
+   "SAT (identity gluing)": true
+  },
+  {
+   "g": 328,
+   "SAT (identity gluing)": true
+  },
+  {
+   "g": 647,
+   "SAT (identity gluing)": true
+  },
+  {
+   "g": 425,
+   "SAT (identity gluing)": true
+  },
+  {
+   "g": 271,
+   "SAT (identity gluing)": true
+  }
+ ]
+}
