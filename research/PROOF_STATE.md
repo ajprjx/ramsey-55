@@ -325,3 +325,14 @@ mckay.md`.
   from the global remainder D. The candidate space at d ∈ [18,22] is
   10¹⁵–10¹⁹ (4,5,d)-types. See `research/campaigns/nbhd-overlap/REPORT.md`
   and `research_log/0018-nbhd-overlap-closed.md`.
+- 2026-11-28 (catalogue reconstruction, closed): the 656-graph catalogue is
+  *not* a complete classification; completeness is McKay–Radziszowski's
+  open conjecture, and with non-extension it is equivalent to R(5,5)=43.
+  Certified with DRAT (drat-trim) and cross-checked with two solvers:
+  (1) none of the 656 has a (5,5)-free one-vertex extension (reproduces
+  MR97); (2) the family is closed under deleting one vertex and
+  re-extending (19,478 classes, 22,690 re-extensions, all known). So any
+  (5,5,43)-graph shares no 41-vertex induced subgraph with a known graph,
+  and the catalogue gives no handle on it. See
+  `research/campaigns/catalogue-reconstruction/REPORT.md` and
+  `research_log/0019-catalogue-reconstruction.md`.

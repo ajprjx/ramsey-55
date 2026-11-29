@@ -1,0 +1,16 @@
+{
+ "phase0": {
+  "graphs (328 + complements)": 656,
+  "not (5,5)-free": 0,
+  "distinct canonical forms": 656
+ },
+ "phase1": {
+  "graphs with an admissible 1-vertex extension": 0,
+  "UNSAT certified by drat-trim": 656,
+  "Glucose agrees with CaDiCaL": 656,
+  "clauses per CNF min/max": [
+   2297,
+   2331
+  ]
+ }
+}

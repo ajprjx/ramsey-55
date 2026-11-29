@@ -1,0 +1,18 @@
+{
+ "distinct 41-vertex deletion classes": 19478,
+ "stats": {
+  "true N(v) found": 19478,
+  "re-extensions": 22690,
+  "re-extension known": 22690,
+  "classes done": 19478
+ },
+ "solutions per class histogram": {
+  "1": 16766,
+  "2": 2430,
+  "3": 82,
+  "4": 184,
+  "5": 14,
+  "6": 2
+ },
+ "unknown examples": []
+}
