@@ -352,3 +352,13 @@ mckay.md`.
   configuration that was piloted, not the problem; the real cost is
   unknown. The STOP verdict rests on the degree-22 case (no R(4,5,22)
   census; ≈10¹⁵ is an estimate). See `campaigns/parity-degree/REPORT.md` §8.
+- 2026-11-29 (exclude degrees 18/24 at n = 43, pilot STOP): degree 18
+  reduces to degree 24 by complementation. Strengthened encoding E1 has
+  five proved cardinality bounds (S1 conditional on H1), validated at order
+  42. Stratified pilot: 8 R(4,5,24) neighbourhoods × {E0, E1}, Kissat
+  900 s, gave 16/16 UNKNOWN; across both pilots 0 of 13 neighbourhoods were
+  decided. No measurable gain, no certificates, and no runtime distribution,
+  so the workload is more than 10 CPU-years with no upper bound. The
+  theorem "no vertex of degree 18 or 24" remains unproved. See
+  `research/campaigns/extreme-degree/REPORT.md` and
+  `research_log/0021-extreme-degree-stop.md`.

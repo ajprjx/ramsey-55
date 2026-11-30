@@ -1,0 +1,42 @@
+[
+ {
+  "index": 280891,
+  "stratum": "aut=48",
+  "edges": null
+ },
+ {
+  "index": 342202,
+  "stratum": "aut=36",
+  "edges": null
+ },
+ {
+  "index": 252846,
+  "stratum": "aut=1,e=116 (min)",
+  "edges": null
+ },
+ {
+  "index": 326185,
+  "stratum": "e=132 (max, E(4,5,24))",
+  "edges": null
+ },
+ {
+  "index": 145115,
+  "stratum": "aut=1,e=120",
+  "edges": null
+ },
+ {
+  "index": 252420,
+  "stratum": "aut=1,e=123 (mode)",
+  "edges": null
+ },
+ {
+  "index": 214687,
+  "stratum": "aut=1,e=123 (mode)",
+  "edges": null
+ },
+ {
+  "index": 129895,
+  "stratum": "aut=1,e=127",
+  "edges": null
+ }
+]
