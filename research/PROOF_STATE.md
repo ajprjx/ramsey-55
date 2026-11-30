@@ -347,3 +347,8 @@ mckay.md`.
   neighbourhoods). The degree-22 case needs an R(4,5,22) census (≈10¹⁵
   graphs, never done). See `research/campaigns/parity-degree/REPORT.md` and
   `research_log/0020-parity-degree-stop.md`.
+- 2026-11-29 (correction to the parity entry above): the "more than 10
+  CPU-years" figure for the degree-24 case bounds only the naive SAT
+  configuration that was piloted, not the problem; the real cost is
+  unknown. The STOP verdict rests on the degree-22 case (no R(4,5,22)
+  census; ≈10¹⁵ is an estimate). See `campaigns/parity-degree/REPORT.md` §8.

@@ -159,3 +159,15 @@ brew install kissat; curl -O https://users.cecs.anu.edu.au/~bdm/data/r45_24.g6
 python -I validate_encoding.py      # needs python-sat
 ./pilot.sh                          # edit SP= to your paths
 ```
+
+## 8. Correction (added 2026-11-29, after review)
+
+§5 item 3 calls "more than 10 CPU-years" a lower bound for L24. That is too
+strong. The figure is 352,366 × 900 s, and it bounds only **this**
+configuration: a naive rooted encoding, a row-order symmetry break and plain
+Kissat. A better method could solve each instance far faster. Examples are
+cardinality and degree-window constraints on W, stronger symmetry breaking,
+cube-and-conquer, or AM-style gluing along an edge between two degree-24
+vertices. So the true cost of L24 is **unknown**, not bounded below. The
+STOP verdict does not depend on this. It rests on L22, which needs an
+R(4,5,22) census; ≈10¹⁵ graphs is MR95's *estimate*, not a count.

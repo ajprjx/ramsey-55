@@ -23,3 +23,7 @@
 - **Verdict: STOP.** Parity is a genuine global 43-vs-42 constraint. But it
   only selects which local case to glue, and the surviving case d = 22 is
   the infeasible middle of the window.
+
+**Correction (2026-11-29):** "more than 10 CPU-years" for L24 holds only
+for the naive encoding used here, not for every method. L24's real cost is
+unknown. The STOP rests on L22. See REPORT §8.
