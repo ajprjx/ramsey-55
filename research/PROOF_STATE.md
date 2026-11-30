@@ -375,3 +375,13 @@ mckay.md`.
   supports of size 10–30, so the method cannot separate 43 from 41. See
   `research/campaigns/binary-kernel/REPORT.md` and
   `research_log/0022-binary-kernel-stop.md`.
+- 2026-11-30 (cycle 0023, degree-24 computational route, STOP):
+  - The edge-tail LP and interleaved pruning were rejected with reasons.
+  - One-vertex grouping gains at most 34× (5,557,203 parents, exact).
+  - First-level cube sampling on 3 R(4,5,24) neighbourhoods: 94/150 cubes
+    UNSAT with DRAT certificates, 56/150 undecided at 300 s.
+  - Censored lower bound: ≥ 1,257 CPU-days per neighbourhood; ≥ ~2 × 10⁶
+    CPU-years for the degree-24 case. That is an Estimate.
+  - "No vertex of degree 18 or 24" remains unproved.
+  - See `research/campaigns/cube-estimate/REPORT.md` and
+    `research_log/0023-cube-estimate-stop.md`.
