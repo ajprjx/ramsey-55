@@ -1,0 +1,3 @@
+distinct_23_vertex_parents=5557203
+first1000_delptg=22383
+first1000_python=22383 (independent deletion + labelg; agrees)

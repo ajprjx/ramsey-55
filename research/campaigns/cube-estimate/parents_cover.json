@@ -1,0 +1,9 @@
+{
+ "graphs": 352366,
+ "distinct_parents": 5557203,
+ "max_children": 34,
+ "lower_bound_cover": 10364,
+ "greedy_cover": 75984,
+ "best_grouping_gain_upper": 34.0,
+ "greedy_gain": 4.64
+}
