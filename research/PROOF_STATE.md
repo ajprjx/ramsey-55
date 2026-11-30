@@ -362,3 +362,16 @@ mckay.md`.
   theorem "no vertex of degree 18 or 24" remains unproved. See
   `research/campaigns/extreme-degree/REPORT.md` and
   `research_log/0021-extreme-degree-stop.md`.
+- 2026-11-29 (correction to the "What is NOT established" section): that
+  section was written before cycles 0011–0021 and is stale where it says
+  no SAT encoding, enumeration, LP or covering argument was attempted.
+  Those cycles attempted SAT encodings with DRAT certificates (0019–0021),
+  enumeration (0019), LP/SDP relaxations (0003, 0017) and neighbourhood
+  gluing (0018). See the entries above. Its headline remains true:
+  R(5,5) ≤ 43 has seen no progress.
+- 2026-11-29 (𝔽₂ adjacency kernels, STOP): the kernel identities are
+  correct but generic. The only Ramsey-specific consequence is that every
+  kernel support has size at least 3. Real 41-vertex Ramsey graphs have
+  supports of size 10–30, so the method cannot separate 43 from 41. See
+  `research/campaigns/binary-kernel/REPORT.md` and
+  `research_log/0022-binary-kernel-stop.md`.

@@ -22,3 +22,20 @@ Distinct from `HYPOTHESES.md` (externally-sourced facts we chose to assume)
    since the task brief is emphatic about this: a SAT-UNSAT result or an
    LP-feasibility result is not a theorem without one, and none exists yet
    because no enumeration has been attempted.
+
+## Status update (2026-11-29, appended; entries above are left as written)
+
+Items 2–5 above predate cycles 0011–0021 and are out of date:
+- **2 (structural restrictions, counting, LP):** attempted. Triangle/K4
+  counts (0011, `triangle-k4-distributions/`), MR counting identities
+  (0013–0015), and the excess-identity range check (0003) were all closed
+  without a contradiction. Edge-rooted structure (0016), rooted SDP (0017),
+  neighbourhood overlap (0018) and parity (0020) were also closed.
+- **3 (gluing):** attempted. Pairwise gluing is nearly unconstrained
+  (0018: 2,080/2,080 SAT).
+- **4 (computational engine):** a SAT/DRAT workflow now exists
+  (`catalogue-reconstruction/`, `parity-degree/`, `extreme-degree/`).
+- **5 (completeness of enumerations):** every UNSAT claim made so far
+  (0019) has a drat-trim-verified certificate and an explicit completeness
+  argument. No claim rests on an uncertified enumeration.
+- **1 (R(4,5) ≤ 25 in Lean):** **still open**, and still load-bearing.

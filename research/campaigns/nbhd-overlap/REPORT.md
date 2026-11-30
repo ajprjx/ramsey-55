@@ -124,3 +124,13 @@ be needed ranges over 10¹⁵–10¹⁹ neighbourhood types. The R(5,5) ≤ 46 p
 coped with this using edge-count-restricted sub-catalogues and about 30
 CPU-years. At 43 the degree window moves onto the peak of the (4,5,n)
 distribution, which is the quantitative reason that method doesn't extend.
+
+**Correction (2026-11-29).** The counts above follow McKay–Radziszowski
+1995, Table 3. Angeltveit–McKay 2024 (arXiv:2409.15709, Table 1) give
+updated statistical estimates:
+- |R(4,5,20)| ≈ 8.57 × 10¹⁸;
+- |R(4,5,21)| ≈ 5.6 × 10¹⁷;
+- |R(4,5,22)| ≈ 1.8 × 10¹⁵;
+- |R(4,5,23)| ≈ 9 × 10¹⁰.
+
+None of the conclusions change.
